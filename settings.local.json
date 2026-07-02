@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd \"C:/Users/배기웅/새 폴더/개인 과제\" && ls -la && echo \"---PARENT---\" && ls -la ..)"
+    ]
+  }
+}
